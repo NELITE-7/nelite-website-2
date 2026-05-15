@@ -1,8 +1,8 @@
 import { Orbitron, Rajdhani, IBM_Plex_Mono } from 'next/font/google';
 import './globals.css';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
-import AmbientBackground from '@/components/AmbientBackground';
+import Navbar from '/components/Navbar';
+import Footer from '/components/Footer';
+import AmbientBackground from '/components/AmbientBackground';
 
 const orbitron = Orbitron({
   subsets: ['latin'],
@@ -23,10 +23,10 @@ const ibmMono = IBM_Plex_Mono({
 });
 
 export const metadata = {
-  title: 'NELITE — Digital Reality Systems',
+  title: 'NELITE Global — Digital Twin & Simulation Systems',
   description:
-    'NELITE is a digital reality and technology company building AI-powered digital twin systems for real-world industries — healthcare, oil & gas, smart cities, and education.',
-  keywords: ['digital twin', 'AI simulation', 'healthcare technology', 'smart city', 'oil and gas', 'NELITE'],
+    'NELITE Global builds AI-powered digital twin systems, simulation platforms, and integrated web & mobile solutions for Healthcare, Oil & Gas, Manufacturing, Logistics, Smart Cities, and Aviation.',
+  keywords: ['digital twin', 'AI simulation', 'healthcare technology', 'smart city', 'oil and gas', 'manufacturing', 'logistics', 'aviation', 'NELITE Global'],
 };
 
 export default function RootLayout({ children }) {
@@ -36,21 +36,12 @@ export default function RootLayout({ children }) {
       className={`${orbitron.variable} ${rajdhani.variable} ${ibmMono.variable}`}
     >
       <body className="bg-n-bg text-n-white font-rajdhani antialiased">
-
-        {/* ── Ambient animated background ── */}
         <AmbientBackground />
-
-        {/* ── Navigation ── */}
         <Navbar />
-
-        {/* ── Page content ── */}
         <main className="relative z-10 min-h-screen pt-[72px]">
           {children}
         </main>
-
-        {/* ── Footer ── */}
         <Footer />
-
       </body>
     </html>
   );

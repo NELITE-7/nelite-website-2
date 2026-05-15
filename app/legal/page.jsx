@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import PageHero from '@/components/PageHero';
+import PageHero from '/components/PageHero';
 
 const privacy = [
   {

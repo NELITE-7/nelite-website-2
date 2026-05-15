@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import PageHero from '@/components/PageHero';
+import PageHero from '/components/PageHero';
 
 const solutions = [
   {
@@ -75,7 +75,7 @@ const solutions = [
     badge: 'Adaptive Engine Running',
     badgeLabel: 'Learning Model',
     product: 'NELITE EduSim',
-    desc: 'Our education digital twin systems create adaptive learning environments that model each student's performance trajectory, learning style, and knowledge gaps — enabling institutions to deliver personalized education at scale.',
+    desc: "Our education digital twin systems create adaptive learning environments that model each student's performance trajectory, learning style, and knowledge gaps — enabling institutions to deliver personalized education at scale.",
     features: [
       'Student performance simulation and predictive analytics',
       'Adaptive curriculum design and delivery modeling',

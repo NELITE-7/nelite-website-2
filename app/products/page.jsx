@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import PageHero from '@/components/PageHero';
+import PageHero from '/components/PageHero';
 
 const products = [
   {

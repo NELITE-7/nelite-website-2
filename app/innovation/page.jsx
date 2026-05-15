@@ -1,4 +1,4 @@
-import PageHero from '@/components/PageHero';
+import PageHero from '/components/PageHero';
 
 const pillars = [
   { num: '01', title: 'AI-Driven Simulation',      body: 'Machine learning models embedded directly into simulation engines — digital twins that learn, adapt, and improve predictions in real time as data flows from the physical world.' },
@@ -39,7 +39,7 @@ export default function InnovationPage() {
   return (
     <>
       <PageHero
-        label="// Innovation Lab"
+        label=" Innovation Lab"
         title="Where AI meets"
         highlight="simulation science"
         subtitle="NELITE's innovation engine pushes the boundaries of digital twin technology — combining cutting-edge AI with rigorous simulation methodology."

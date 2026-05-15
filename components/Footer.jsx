@@ -6,8 +6,10 @@ const cols = [
     links: [
       { label: 'Healthcare Twins',   href: '/solutions' },
       { label: 'Oil & Gas Twins',    href: '/solutions' },
+      { label: 'Manufacturing',      href: '/solutions' },
+      { label: 'Logistics Twins',    href: '/solutions' },
       { label: 'Smart City Twins',   href: '/solutions' },
-      { label: 'Education Twins',    href: '/solutions' },
+      { label: 'Aviation Twins',     href: '/solutions' },
     ],
   },
   {
@@ -15,8 +17,10 @@ const cols = [
     links: [
       { label: 'NELITE HMS',         href: '/products' },
       { label: 'NELITE ReservoirX',  href: '/products' },
+      { label: 'NELITE ManuSim',     href: '/products' },
+      { label: 'NELITE LogixOS',     href: '/products' },
       { label: 'NELITE CityOS',      href: '/products' },
-      { label: 'NELITE EduSim',      href: '/products' },
+      { label: 'NELITE AviaSim',     href: '/products' },
     ],
   },
   {
@@ -41,11 +45,16 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           {/* Brand */}
           <div>
-            <div className="font-orbitron text-xl font-black tracking-widest text-n-cyan text-glow-cyan mb-3">
-              NELITE
+            <div className="flex items-center gap-2 mb-3">
+              <div className="font-orbitron text-xl font-black tracking-widest text-n-cyan text-glow-cyan">
+                NELITE
+              </div>
+              <span className="font-mono text-[0.6rem] tracking-[0.3em] text-n-muted uppercase border border-n-cyan/30 px-1.5 py-0.5 rounded-sm">
+                Global
+              </span>
             </div>
             <p className="text-n-muted text-sm leading-relaxed max-w-[260px] mb-6">
-              Building the digital layer of reality — where every major system in the world can be simulated, understood, and improved.
+              We design, build, and deploy intelligent digital twin systems and simulation platforms that help industries operate smarter, safer, and more efficiently.
             </p>
             <div className="flex gap-3 flex-wrap">
               {['LinkedIn', 'Twitter/X', 'GitHub', 'YouTube'].map((s) => (
@@ -85,10 +94,10 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-n2">
           <p className="font-mono text-[0.62rem] tracking-wider text-n-dim">
-            © {new Date().getFullYear()} NELITE Digital Reality Systems. All rights reserved.
+            © {new Date().getFullYear()} NELITE Global. All rights reserved.
           </p>
           <div className="flex items-center gap-3">
-            <span className="w-2 h-2 rounded-full bg-n-green animate-pulse-slow shadow-[0_0_8px_rgba(0,255,136,0.6)]" />
+            <span className="w-2 h-2 rounded-full bg-n-green animate-pulse shadow-[0_0_8px_rgba(0,255,136,0.6)]" />
             <span className="font-mono text-[0.62rem] tracking-wider text-n-dim">Systems Operational</span>
           </div>
         </div>

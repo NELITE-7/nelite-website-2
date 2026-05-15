@@ -1,4 +1,5 @@
-'use client';
+'use client' 
+
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -35,13 +36,22 @@ export default function Navbar() {
         }`}
       >
         {/* Logo */}
-        <Link href="/" className="flex flex-col leading-none group">
-          <span className="font-orbitron text-xl font-black tracking-widest text-n-cyan text-glow-cyan">
-            NELITE
-          </span>
-          <span className="font-mono text-[0.55rem] tracking-[0.25em] text-n-muted mt-[-2px]">
-            DIGITAL REALITY
-          </span>
+        <Link href="/" className="flex items-center gap-3 group">
+          <div className="w-9 h-9 relative flex-shrink-0">
+            {/* SVG representation of the N logo */}
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
+              <circle cx="50" cy="50" r="48" stroke="rgba(0,212,255,0.3)" strokeWidth="1"/>
+              <text x="50" y="68" textAnchor="middle" fontFamily="Orbitron" fontWeight="900" fontSize="62" fill="#00d4ff">N</text>
+            </svg>
+          </div>
+          <div className="flex flex-col leading-none">
+            <span className="font-orbitron text-lg font-black tracking-widest text-n-cyan text-glow-cyan">
+              NELITE
+            </span>
+            <span className="font-mono text-[0.5rem] tracking-[0.28em] text-n-muted uppercase">
+              Global
+            </span>
+          </div>
         </Link>
 
         {/* Desktop links */}

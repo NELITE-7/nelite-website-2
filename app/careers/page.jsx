@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import PageHero from '@/components/PageHero';
+import PageHero from '/components/PageHero';
 
 const perks = [
   { title: 'Meaningful Work',         body: 'Every system you build impacts hospitals, cities, and industries that touch millions of lives. Your code matters here.' },
